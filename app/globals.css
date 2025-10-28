@@ -1,0 +1,7 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Safe global tweaks (no @apply) */
+:root { --ring: 0 0% 10%; }
+html, body { height: 100%; }
